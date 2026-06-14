@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Web Notes Pro",
+  "version": "1.5",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "dashboard.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
