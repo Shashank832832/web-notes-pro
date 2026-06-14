@@ -1,0 +1,19 @@
+{
+  "name": "web-notes-pro",
+  "version": "1.5.0",
+  "description": "A Chrome extension for taking screenshots and managing web notes",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Load the extension in Chrome at chrome://extensions/'",
+    "build": "echo 'Extension is ready for production'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "screenshots",
+    "notes",
+    "web-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
